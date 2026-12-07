@@ -242,16 +242,20 @@ function MISSION.SetupFlybyCutscene()
 	local targetView = cameraAnimator:GetComputedView()
 	cameraAnimator:Update(0, gameses:GetPlayerCar())
 
+	-- GetOrigin() and GetAngles() are references which change with the current view
+	local targetOrigin = targetView:GetOrigin():Clone()
+	local targetAngles = targetView:GetAngles():Clone()
+
 	MISSION.cutCameras = {
 		{
 			{ Vector3D.new(1886, 4, -610), Vector3D.new(30, -60, -20), 0, targetView:GetFOV() },
 			{ Vector3D.new(1886, 4, -610), Vector3D.new(20, -40, 0), 0.25, targetView:GetFOV() },
 			{ Vector3D.new(1886, 1.5, -610), Vector3D.new(6, -40, 0), 2, targetView:GetFOV() },
 			{ Vector3D.new(1855, 2.5, -648), Vector3D.new(0, -40, 0), 2.5, targetView:GetFOV() },
-			{ targetView:GetOrigin(), targetView:GetAngles(), 3.0, targetView:GetFOV() },
-			{ targetView:GetOrigin(), targetView:GetAngles(), 3.5, targetView:GetFOV() },
-			{ targetView:GetOrigin(), targetView:GetAngles(), 4.0, targetView:GetFOV() },
-			{ targetView:GetOrigin(), targetView:GetAngles(), 4.5, targetView:GetFOV() }
+			{ targetOrigin, targetAngles, 3.0, targetView:GetFOV() },
+			{ targetOrigin, targetAngles, 3.5, targetView:GetFOV() },
+			{ targetOrigin, targetAngles, 4.0, targetView:GetFOV() },
+			{ targetOrigin, targetAngles, 4.5, targetView:GetFOV() }
 		}
 	}
 

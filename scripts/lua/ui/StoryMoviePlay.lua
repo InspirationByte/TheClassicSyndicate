@@ -23,6 +23,9 @@ local StoryMoviePlay = class()
 			self.movieName = args
 		end
 		
+		-- mission list is stored in the saved game, old ones have names of the MPEG files
+		self.movieName = self.movieName:gsub("%.mpg$", ".webm")
+
 		Msg(string.format("Movie name %s\n", self.movieName))
 	end
 	

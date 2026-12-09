@@ -1,0 +1,21 @@
+﻿MCD_FE_UNDERCOVER		"Под прикрытием";
+MCD_FE_HIGHSCORES		"Рекорды";
+MCD_FE_OPTIONS			"Настройки";
+MCD_FE_TAKEARIDE		"Прокатиться";
+MCD_FE_DRIVINGGAMES		"Мини-игры";
+MCD_FE_CHEATS			"Читы";
+MCD_FE_TRAINING			"Тренировка";
+MCD_FE_CARCHASES		"Погони";
+
+MCD_FE_TITLE_UNDERCOVER		"Под прикрытием:";
+MCD_FE_TITLE_HIGHSCORES		"Рекорды:";
+MCD_FE_TITLE_OPTIONS		"Настройки:";
+MCD_FE_TITLE_TAKEARIDE		"Прокатиться:";
+MCD_FE_TITLE_CHOOSECAR		"Выбор машины:";
+MCD_FE_TITLE_DRIVINGGAMES	"Мини-игры:";
+MCD_FE_TITLE_TRAINING		"Тренировка:";
+MCD_FE_TITLE_CARCHASES		"Погони:";
+
+MCD_FE_NEWGAME			"Новая игра";
+MCD_FE_CANCEL			"Отмена";
+MCD_FE_QUIT				"Выход";

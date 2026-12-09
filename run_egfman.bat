@@ -1,2 +1,2 @@
 cd ..\..\Bin64\
-start egfman -devAddon Addons/TheClassicSyndicate
+start egfman2 -devAddon Addons/TheClassicSyndicate

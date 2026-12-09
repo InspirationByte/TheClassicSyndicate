@@ -38,12 +38,15 @@ local ModInit = {
 -- Missions Index (Menu)
 local MiamiMissionsIdx = -1
 
+-- Driver 1 main menu
+local McdFrontend = nil
+
 -- Miami (Classic) Missions
 local MiamiMissionsList = {
 	{
 		id = "intro",
 		screen = "story_movie_play", 
-		args = "render02.mpg" 
+		args = "render02.webm" 
 	},
 	{
 		id = "mcd00", 
@@ -79,7 +82,7 @@ local MiamiMissionsList = {
 	{
 		id = "cleanup_movie",
 		screen = "story_movie_play",
-		args = {"render51.mpg", "message.call_cleanup"} 
+		args = {"render51.webm", "message.call_cleanup"} 
 	},
 	{
 		id = "mcd04a",
@@ -101,7 +104,7 @@ local MiamiMissionsList = {
 	{
 		id = "boatchase_movie_1",
 		screen = "story_movie_play",
-		args = "render24.mpg"
+		args = "render24.webm"
 	},
 	{
 		id = "mcd05b",
@@ -110,7 +113,7 @@ local MiamiMissionsList = {
 	{
 		id = "boatchase_movie_2",
 		screen = "story_movie_play",
-		args = "render65.mpg"
+		args = "render65.webm"
 	},
 	{
 		id = "mcd05c",
@@ -119,7 +122,7 @@ local MiamiMissionsList = {
 	{
 		id = "boatchase_movie_end",
 		screen = "story_movie_play",
-		args = "render25.mpg"
+		args = "render25.webm"
 	},
 	{
 		id = "mcd_flat_nextmessage",
@@ -133,7 +136,7 @@ local MiamiMissionsList = {
 	{
 		id = "rufus_bustoutjeanpaul_movie", 
 		screen = "story_movie_play", 
-		args = "render01.mpg"
+		args = "render01.webm"
 	},
 	{
 		id = "mcd07a_activelife", 
@@ -151,7 +154,7 @@ local MiamiMissionsList = {
 	{
 		id = "payback_movie",
 		screen = "story_movie_play",
-		args = {"render59.mpg", "message.call_payback"}
+		args = {"render59.webm", "message.call_payback"}
 	},
 	{
 		id = "mcd08", 
@@ -160,7 +163,7 @@ local MiamiMissionsList = {
 	{
 		id = "shipment_movie",
 		screen = "story_movie_play",
-		args = {"render56.mpg", "message.call_shipment"} 
+		args = {"render56.webm", "message.call_shipment"} 
 	},
 	{
 		id = "mcd09", 
@@ -183,7 +186,7 @@ local MiamiMissionsList = {
 	{
 		id = "diangio_movie",
 		screen = "story_movie_play",
-		args = {"render59.mpg", "message.call_diangio"}
+		args = {"render59.webm", "message.call_diangio"}
 	},
 	{
 		id = "mcd11_activelife",
@@ -197,7 +200,7 @@ local MiamiMissionsList = {
 	{
 		id = "baitforatrap_movie",
 		screen = "story_movie_play",
-		args = {"render59.mpg", "message.call_baitforatrap"}
+		args = {"render59.webm", "message.call_baitforatrap"}
 	},
 	{
 		id = "mcd12_activelife",
@@ -206,7 +209,7 @@ local MiamiMissionsList = {
 	{
 		id = "informant_movie",
 		screen = "story_movie_play",
-		args = "render03.mpg"
+		args = "render03.webm"
 	},
 	{
 		id = "mcd13",
@@ -215,7 +218,7 @@ local MiamiMissionsList = {
 	{
 		id = "informant_end",
 		screen = "story_movie_play",
-		args = "render05.mpg"
+		args = "render05.webm"
 	},
 	{
 		id = "ending", 
@@ -397,6 +400,10 @@ function ModInit:Init()
 	}
 	
 	MiamiMissionsIdx = table.insert(StoryGameExtraElems, MiamiMissionsElem)
+
+	-- Driver 1 main menu
+	McdFrontend = include("scripts/lua/McdFrontend.lua")
+	McdFrontend.Enable(MiamiMissionsElem)
 	
 	SetHudCreateCallback("mcdHUDInitializer", function(scheme)
 		local levName = world:GetLevelName()
@@ -430,6 +437,8 @@ end
 
 -- Deinitialization function
 function ModInit:DeInit()
+	McdFrontend.Disable()
+
 	localize.RemoveTokensFile("mcd_missions")
 	
 	EmitterSounds.MCDMessages = nil			-- Vocal messages SFX

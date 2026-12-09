@@ -1,0 +1,7 @@
+BaseUnlit
+{
+	BaseTexture "ui/mcd_frontend_bg";
+	address "clamp";
+	translucent "0";
+	vertexcolor "1";
+};

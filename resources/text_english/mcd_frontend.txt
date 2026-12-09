@@ -1,0 +1,21 @@
+MCD_FE_UNDERCOVER		"Undercover";
+MCD_FE_HIGHSCORES		"High Scores";
+MCD_FE_OPTIONS			"Options";
+MCD_FE_TAKEARIDE		"Take A Ride";
+MCD_FE_DRIVINGGAMES		"Driving Games";
+MCD_FE_CHEATS			"Cheats";
+MCD_FE_TRAINING			"Training";
+MCD_FE_CARCHASES		"Car Chases";
+
+MCD_FE_TITLE_UNDERCOVER		"Undercover:";
+MCD_FE_TITLE_HIGHSCORES		"High Scores:";
+MCD_FE_TITLE_OPTIONS		"Options:";
+MCD_FE_TITLE_TAKEARIDE		"Take A Ride:";
+MCD_FE_TITLE_CHOOSECAR		"Choose your car:";
+MCD_FE_TITLE_DRIVINGGAMES	"Driving Games:";
+MCD_FE_TITLE_TRAINING		"Training:";
+MCD_FE_TITLE_CARCHASES		"Car Chases:";
+
+MCD_FE_NEWGAME			"New Game";
+MCD_FE_CANCEL			"Cancel";
+MCD_FE_QUIT				"Quit";

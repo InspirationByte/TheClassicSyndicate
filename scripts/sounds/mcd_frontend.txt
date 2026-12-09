@@ -1,0 +1,8 @@
+default channel "CHAN_MENU";
+default is2d	1;
+
+"mcd.menu_error"
+{
+	"wave" 		"ui/error.wav";
+	"volume"	"1";
+};

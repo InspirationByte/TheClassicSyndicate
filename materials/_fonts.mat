@@ -1,0 +1,4 @@
+BaseUnlit
+{
+	cooper_msdf "ui/cooper_msdf" "usage:fonts";
+};

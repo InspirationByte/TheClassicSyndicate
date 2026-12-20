@@ -6,8 +6,8 @@
 {
 	"0"
 	{
-		reg	"cooper";
-		bld 	"cooper_bold";
+		// has only one style, it is also used as bold
+		reg	"cooper_msdf";
 	}
 }
 

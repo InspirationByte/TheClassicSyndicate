@@ -1,0 +1,27 @@
+objects
+{
+	obj 00_HedgeWall01
+	{
+		position 1626 0 -802;
+		rotation 0 -90 0;
+		tileX 22;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1574 0 -886;
+		rotation 0 0 0;
+		tileX 9;
+		tileY 34;
+		visGroupId 0;
+	};
+	obj 00_Water_29x32
+	{
+		position 1554 0 -1014;
+		rotation 0 0 0;
+		tileX 4;
+		tileY 2;
+		visGroupId 0;
+	};
+};

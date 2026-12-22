@@ -1,0 +1,27 @@
+objects
+{
+	obj 15_BuildingSetR
+	{
+		position 1506.82 0 727.648;
+		rotation -2.33025e-06 -26.8112 4.18567e-05;
+		tileX 65535;
+		tileY 65535;
+		visGroupId 0;
+	};
+	obj 15_BuildingSetR
+	{
+		position 1322.02 0 753.878;
+		rotation 180 -65.4678 -180;
+		tileX 65535;
+		tileY 21;
+		visGroupId 0;
+	};
+	obj 15_BuildingSetL
+	{
+		position 1490.59 0 695.518;
+		rotation -2.33025e-06 -26.8112 4.18567e-05;
+		tileX 65535;
+		tileY 65535;
+		visGroupId 0;
+	};
+};

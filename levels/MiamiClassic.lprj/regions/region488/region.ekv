@@ -1,0 +1,100 @@
+objects
+{
+	obj 00_MuretHedge02_Long
+	{
+		position -1810 0 -218;
+		rotation 0 -270 0;
+		tileX 59;
+		tileY 9;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Long
+	{
+		position -1810 0 -138;
+		rotation 0 -270 0;
+		tileX 59;
+		tileY 29;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Long
+	{
+		position -1810 0 -58;
+		rotation 0 -270 0;
+		tileX 59;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj CB00_BuildingHotelThing
+	{
+		position -1794 0 -154;
+		rotation 0 -90 0;
+		tileX 63;
+		tileY 25;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -1811 -0.706406 -87.0995;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 42;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -1814.44 0 -81.3403;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 43;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -1811.82 0 -215.982;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -1810.07 0 -236.911;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -1812.21 -0.286133 -243.83;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj mcd_palm02psx
+	{
+		position -1802.47 0 -240.684;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj mcd_palm02psx
+	{
+		position -1799.51 0 -57.3042;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 49;
+		visGroupId 0;
+	};
+};
+occluders
+{
+	occluder
+	{
+		start -1845.81 7.62939e-06 -248.369;
+		end -1726.78 0 -350.669;
+		height 6.5638;
+	};
+};

@@ -1,0 +1,91 @@
+objects
+{
+	obj D07_BuildingSetL
+	{
+		position -598 0 58;
+		rotation 0 -180 0;
+		tileX 42;
+		tileY 14;
+		visGroupId 0;
+	};
+	obj D07_BuildingSetR
+	{
+		position -538 0 54;
+		rotation 0 -180 0;
+		tileX 57;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj D07_PavementSetL
+	{
+		position -598 0.0681763 58;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 14;
+		visGroupId 0;
+	};
+	obj D07_PavementSetR
+	{
+		position -538 0.0681763 54;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03_Long16
+	{
+		position -634 0 10;
+		rotation 0 -270 0;
+		tileX 33;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj D07_BuildingSetR
+	{
+		position -685.744 0 20.6662;
+		rotation 0 72.5511 0;
+		tileX 65535;
+		tileY 61;
+		visGroupId 0;
+	};
+	obj D06_BuildingSetR
+	{
+		position -613.58 0 45.6443;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 11;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03AngleInv
+	{
+		position -738 0 14;
+		rotation 0 -180 0;
+		tileX 7;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj 00_WaterHedge_VeryLongDet
+	{
+		position -741.6 0 14;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj 00_Island01_Small
+	{
+		position -749.583 -0.0538177 3.16452;
+		rotation 180 -53.068 -180;
+		tileX 65535;
+		tileY 0;
+		visGroupId 0;
+	};
+	obj mcd_palm02psx
+	{
+		position -767.257 0 2.61197;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 0;
+		visGroupId 0;
+	};
+};

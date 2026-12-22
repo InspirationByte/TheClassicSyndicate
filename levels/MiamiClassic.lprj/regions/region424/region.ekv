@@ -1,0 +1,35 @@
+objects
+{
+	obj 00_JunctionMed
+	{
+		position -1826 0 -514;
+		rotation 0 -180 0;
+		tileX 55;
+		tileY 63;
+		visGroupId 0;
+	};
+	obj 00_JunctionThin
+	{
+		position -1838 0 -514;
+		rotation 0 -180 0;
+		tileX 52;
+		tileY 63;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Long12
+	{
+		position -1834 0 -526;
+		rotation 0 -180 0;
+		tileX 53;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Med8
+	{
+		position -1846 0 -526;
+		rotation 0 -270 0;
+		tileX 50;
+		tileY 60;
+		visGroupId 0;
+	};
+};

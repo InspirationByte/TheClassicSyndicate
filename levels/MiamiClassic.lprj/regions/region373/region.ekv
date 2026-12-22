@@ -1,0 +1,147 @@
+objects
+{
+	obj 00_Water_13x11
+	{
+		position 1310 0 -1034;
+		rotation 0 -270 0;
+		tileX 7;
+		tileY 61;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -1030;
+		rotation 0 -270 0;
+		tileX 18;
+		tileY 62;
+		visGroupId 0;
+	};
+	obj 00_Water_2x32
+	{
+		position 1378 0 -1198;
+		rotation 0 0 0;
+		tileX 24;
+		tileY 20;
+		visGroupId 0;
+	};
+	obj 00_Water_2x32
+	{
+		position 1378 0 -1070;
+		rotation 0 0 0;
+		tileX 24;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj 00_Water_29x32
+	{
+		position 1438 0 -1142;
+		rotation 0 0 0;
+		tileX 39;
+		tileY 34;
+		visGroupId 0;
+	};
+	obj 00_Water_20x20
+	{
+		position 1334 0 -1098;
+		rotation 0 -180 0;
+		tileX 13;
+		tileY 45;
+		visGroupId 0;
+	};
+	obj 00_Water_20x20
+	{
+		position 1334 0 -1178;
+		rotation 0 -180 0;
+		tileX 13;
+		tileY 25;
+		visGroupId 0;
+	};
+	obj 00_Island01
+	{
+		position 1320.16 0 -1065.83;
+		rotation 180 72.151 180;
+		tileX 65535;
+		tileY 53;
+		visGroupId 0;
+	};
+	obj D00_Warehouse02
+	{
+		position 1294.99 0 -1056.42;
+		rotation 0 29.8773 0;
+		tileX 65535;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj D00_Warehouse02
+	{
+		position 1327.51 0 -1027.55;
+		rotation 0 -13.9778 2.64144e-05;
+		tileX 65535;
+		tileY 63;
+		visGroupId 0;
+	};
+	obj D00_Warehouse01
+	{
+		position 1327.72 0 -1080.78;
+		rotation 0 14.7249 0;
+		tileX 65535;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1345.02 0 -1059.88;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1302.92 0 -1081.19;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1301.18 0 -1046.3;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1304.08 -2.1105 -1041.7;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 59;
+		visGroupId 0;
+	};
+	obj mcd_palm02psx
+	{
+		position 1337.63 0 -1052.73;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 56;
+		visGroupId 0;
+	};
+	obj mcd_palm02psx
+	{
+		position 1300.48 0 -1070.47;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj mcd_palm01psx
+	{
+		position 1325.22 0 -1041.82;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 59;
+		visGroupId 0;
+	};
+};

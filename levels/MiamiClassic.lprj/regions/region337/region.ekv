@@ -1,0 +1,51 @@
+objects
+{
+	obj 00_HedgeWall01
+	{
+		position 260 0 -1302;
+		rotation 0 -180 0;
+		tileX 1;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 302 0 -1306;
+		rotation 0 0 0;
+		tileX 11;
+		tileY 57;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 308 0 -1314;
+		rotation 0 0 0;
+		tileX 13;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position 308 0 -1346;
+		rotation 0 -270 0;
+		tileX 13;
+		tileY 47;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 263.138 0 -1303.42;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 268.207 -1.2171 -1301.37;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+};

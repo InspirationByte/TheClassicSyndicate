@@ -1,0 +1,107 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 1358 0 -202;
+		rotation 0 -270 0;
+		tileX 19;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1486 0 -202;
+		rotation 0 -270 0;
+		tileX 51;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1358 0 -78;
+		rotation 0 0 0;
+		tileX 19;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1486 0 -78;
+		rotation 0 0 0;
+		tileX 51;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1533.44 0 -56.0674;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj mcd_boat01red
+	{
+		position 1530.18 0 -125.429;
+		rotation -0 -73.1688 -7.46198e-05;
+		tileX 65535;
+		tileY 32;
+		visGroupId 0;
+	};
+	obj mcd_deck01
+	{
+		position 1426 0 -246;
+		rotation 0 -180 0;
+		tileX 36;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj mcd_boat02
+	{
+		position 1415.59 0 -244.727;
+		rotation 180 -23.8858 180;
+		tileX 65535;
+		tileY 6;
+		visGroupId 0;
+	};
+	obj mcd_boat01yellow
+	{
+		position 1441.5 0 -243.171;
+		rotation 0 14.8448 0;
+		tileX 65535;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj mcd_boat02b
+	{
+		position 1462.41 0 -243.931;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj mcd_boat02
+	{
+		position 1494.5 0 -245.834;
+		rotation 0 41.9302 0;
+		tileX 65535;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj 00_Island01_Small
+	{
+		position 1533.25 0 -49.2485;
+		rotation -180 -36.2426 180;
+		tileX 65535;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj D00_Warehouse02
+	{
+		position 1525.97 0 -43.5527;
+		rotation 180 -61.678 -180;
+		tileX 65535;
+		tileY 53;
+		visGroupId 0;
+	};
+};

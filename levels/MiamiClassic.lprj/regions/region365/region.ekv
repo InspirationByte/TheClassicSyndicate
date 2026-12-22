@@ -1,0 +1,147 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position -578 0 -1034;
+		rotation 0 -270 0;
+		tileX 47;
+		tileY 61;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position -578 0 -1162;
+		rotation 0 -270 0;
+		tileX 47;
+		tileY 29;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position -566 0 -1054;
+		rotation 0 -270 0;
+		tileX 50;
+		tileY 56;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position -558 0 -1090;
+		rotation 0 -180 0;
+		tileX 52;
+		tileY 47;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position -534 0 -1094;
+		rotation 0 0 0;
+		tileX 58;
+		tileY 46;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position -534 0 -1126;
+		rotation 0 -270 0;
+		tileX 58;
+		tileY 38;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position -534 0 -1190;
+		rotation 0 -270 0;
+		tileX 58;
+		tileY 22;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short2
+	{
+		position -534 0 -1238;
+		rotation 0 -270 0;
+		tileX 58;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01ShortFront
+	{
+		position -534 0 -1258;
+		rotation 0 -270 0;
+		tileX 58;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01ShortFront
+	{
+		position -534 0 -1270;
+		rotation 0 -270 0;
+		tileX 58;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position -710 0 -1038;
+		rotation 0 -90 0;
+		tileX 14;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj 00_WaterEnd01b
+	{
+		position -562.477 0 -1030;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 62;
+		visGroupId 0;
+	};
+	obj 00_WaterHedge_LongDet
+	{
+		position -562.477 0 -1054;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 56;
+		visGroupId 0;
+	};
+	obj 00_WaterHedge_LongDet
+	{
+		position -562.477 0 -1086;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 48;
+		visGroupId 0;
+	};
+	obj D02_BuildingSetR
+	{
+		position -598 2.6935 -1070;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -717.467 0 -1039.12;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position -741.713 0 -1028.04;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 62;
+		visGroupId 0;
+	};
+	obj 17_BuildingSet02
+	{
+		position -666 0 -1058;
+		rotation 0 0 0;
+		tileX 25;
+		tileY 55;
+		visGroupId 0;
+	};
+};

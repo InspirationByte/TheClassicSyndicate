@@ -1,0 +1,761 @@
+objects
+{
+	obj DG0_Warehouse03
+	{
+		position 790 0 -814;
+		rotation 0 0 0;
+		tileX 5;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj DG0_Warehouse01
+	{
+		position 814 0 -814;
+		rotation 0 0 0;
+		tileX 11;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj DG0_Warehouse02
+	{
+		position 842 0 -802;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj DG0_Warehouse01
+	{
+		position 866 0 -802;
+		rotation 0 -180 0;
+		tileX 24;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj DG0_Warehouse02
+	{
+		position 902 0 -788.563;
+		rotation 0 -90 0;
+		tileX 33;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Inner
+	{
+		position 906 0 -814;
+		rotation 0 -270 0;
+		tileX 34;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Small
+	{
+		position 906 0 -806;
+		rotation 0 -270 0;
+		tileX 34;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Med
+	{
+		position 898 0 -814;
+		rotation 0 0 0;
+		tileX 32;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Small
+	{
+		position 886 0 -814;
+		rotation 0 0 0;
+		tileX 29;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_ExtraSmall
+	{
+		position 878 0 -814;
+		rotation 0 0 0;
+		tileX 27;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_SemiLong
+	{
+		position 814 0 -826;
+		rotation 0 -270 0;
+		tileX 11;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Inner
+	{
+		position 814 0 -846;
+		rotation 0 -270 0;
+		tileX 11;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_SemiLong
+	{
+		position 798 0 -846;
+		rotation 0 0 0;
+		tileX 7;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_ExtraSmall
+	{
+		position 990 0 -806;
+		rotation 0 -180 0;
+		tileX 55;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj 00_Water_29x32
+	{
+		position 966 0 -866;
+		rotation 0 -180 0;
+		tileX 49;
+		tileY 39;
+		visGroupId 0;
+	};
+	obj 00_Water_29x32
+	{
+		position 967 0 -995.488;
+		rotation 0 -180 0;
+		tileX 49;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 842 0 -994;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_Water_18x32
+	{
+		position 842 0 -898;
+		rotation 0 -90 0;
+		tileX 18;
+		tileY 31;
+		visGroupId 0;
+	};
+	obj 00_Water_4x18
+	{
+		position 770 0 -894;
+		rotation 0 -180 0;
+		tileX 0;
+		tileY 32;
+		visGroupId 0;
+	};
+	obj 00_Water_3x36
+	{
+		position 838 0 -854;
+		rotation 0 -90 0;
+		tileX 17;
+		tileY 42;
+		visGroupId 0;
+	};
+	obj 00_Water_23x8
+	{
+		position 862 0 -834;
+		rotation 0 -90 0;
+		tileX 23;
+		tileY 47;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 811.65 0 -791.522;
+		rotation 180 19.3422 180;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 813.599 0 -776.982;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 61;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 836.923 0 -773.147;
+		rotation 180 -31.3593 180;
+		tileX 65535;
+		tileY 62;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 857.099 0 -789.407;
+		rotation 180 51.9679 180;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 878.436 0 -778.354;
+		rotation 180 17.1578 180;
+		tileX 65535;
+		tileY 61;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 958.39 0 -786.928;
+		rotation 180 -28.322 180;
+		tileX 65535;
+		tileY 59;
+		visGroupId 0;
+	};
+	obj 00_WaterSand_LongDet
+	{
+		position 830 0 -817.575;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_WaterSand_LongDet
+	{
+		position 862 0 -817.575;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_WaterSandEnd01b
+	{
+		position 886 0 -817.575;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_WaterSand_LongDet
+	{
+		position 817.589 -0.0119019 -822;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 50;
+		visGroupId 0;
+	};
+	obj 00_WaterSandEnd01
+	{
+		position 817.589 -0.0119019 -842;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 45;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 821.315 0 -819.176;
+		rotation 0 -23.4053 0;
+		tileX 65535;
+		tileY 50;
+		visGroupId 0;
+	};
+	obj DG0_Container01
+	{
+		position 784.939 0 -844.183;
+		rotation 0 34.9956 0;
+		tileX 65535;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 821.509 0 -822.561;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 50;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 818.565 -1.52675 -826.591;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 49;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_ExtraSmall
+	{
+		position 982 0 -806;
+		rotation 0 -180 0;
+		tileX 53;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Small
+	{
+		position 974 0 -806;
+		rotation 0 -180 0;
+		tileX 51;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_SemiLong
+	{
+		position 954 0 -806;
+		rotation 0 -180 0;
+		tileX 46;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_SemiLong
+	{
+		position 922 0 -806;
+		rotation 0 -180 0;
+		tileX 38;
+		tileY 54;
+		visGroupId 0;
+	};
+	obj mcd_deck01
+	{
+		position 994.411 0 -813.988;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 52;
+		visGroupId 0;
+	};
+	obj mcd_sign_turnleft
+	{
+		position 974 1.69972 -782;
+		rotation 0 -90 0;
+		tileX 51;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj mcd_sign_turnleft
+	{
+		position 970 1.69972 -782;
+		rotation 0 -90 0;
+		tileX 50;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj mcd_sign_turnleft
+	{
+		position 966 1.69972 -782;
+		rotation 0 -90 0;
+		tileX 49;
+		tileY 60;
+		visGroupId 0;
+	};
+	obj mcd_sign_turnleft
+	{
+		position 962 1.69972 -782;
+		rotation 0 -90 0;
+		tileX 48;
+		tileY 60;
+		visGroupId 0;
+	};
+};
+occluders
+{
+	occluder
+	{
+		start 915.564 0 -780.428;
+		end 900.089 4.76837e-07 -756.114;
+		height 5.88799;
+	};
+	occluder
+	{
+		start 796.124 0 -800.455;
+		end 835.902 4.76837e-07 -800.239;
+		height 6.00181;
+	};
+	occluder
+	{
+		start 844.067 0 -800.217;
+		end 875.855 0 -800.131;
+		height 5.95407;
+	};
+	occluder
+	{
+		start 852.011 0 -800.209;
+		end 876.093 0 -815.778;
+		height 5.73577;
+	};
+	occluder
+	{
+		start 779.951 9.53674e-07 -847.928;
+		end 764.404 0 -800.225;
+		height 5.95181;
+	};
+	occluder
+	{
+		start 779.909 4.76837e-07 -800.129;
+		end 764.127 9.53674e-07 -847.908;
+		height 6.03855;
+	};
+	occluder
+	{
+		start 1004.23 4.76837e-07 -771.717;
+		end 1019.84 0 -771.83;
+		height 5.92802;
+	};
+};
+brushes
+{
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 -0 -0 908;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 -0 -0 -912;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 1 -0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 1 808;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 -1 -816;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 -0 -0 876;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 -0 -0 -912;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 1 -0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 1 816;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 -1 -820;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 -0 -0 780;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 -0 -0 -816;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 1 -0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 1 848;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 -1 -852;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 -0 -0 816;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 -0 -0 -820;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 1 -0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 1 816;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 -1 -848;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 0;
+		def parking_volume;
+		faces
+		{
+			face tools\occluder
+			{
+				N -1 -0 -0 900;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N 1 -0 -0 -916;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 1 -0 -6;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -0 1 781;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -0 -1 -804;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+	brush
+	{
+		name "";
+		region 403;
+		groupId 65535;
+		visGroupId 2;
+		def parking_volume;
+		faces
+		{
+			face tools\occluder
+			{
+				N -1 -0 -0 780;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N 1 -0 -0 -852;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 1 -0 -6;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -0 1 800;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\occluder
+			{
+				N -0 -0 -1 -816;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+};

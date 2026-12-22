@@ -1,0 +1,163 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 1486 0 50;
+		rotation 0 0 0;
+		tileX 51;
+		tileY 12;
+		visGroupId 0;
+	};
+	obj 01_BuildingSetR
+	{
+		position 1494 0 162;
+		rotation 0 -90 0;
+		tileX 53;
+		tileY 40;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1358 0 54;
+		rotation 0 -270 0;
+		tileX 19;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position 1326 0 30;
+		rotation 0 0 0;
+		tileX 11;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position 1390 0 30;
+		rotation 0 0 0;
+		tileX 27;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 1422 0 30;
+		rotation 0 -90 0;
+		tileX 35;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1426 0 54;
+		rotation 0 -270 0;
+		tileX 36;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1430 0 50;
+		rotation 0 0 0;
+		tileX 37;
+		tileY 12;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 1446 0 50;
+		rotation 0 -90 0;
+		tileX 41;
+		tileY 12;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1450 0 74;
+		rotation 0 -270 0;
+		tileX 42;
+		tileY 18;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1454 0 74;
+		rotation 0 0 0;
+		tileX 43;
+		tileY 18;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 1470 0 74;
+		rotation 0 -90 0;
+		tileX 47;
+		tileY 18;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1474 0 98;
+		rotation 0 -270 0;
+		tileX 48;
+		tileY 24;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1478 0 98;
+		rotation 0 0 0;
+		tileX 49;
+		tileY 24;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 1494 0 98;
+		rotation 0 -90 0;
+		tileX 53;
+		tileY 24;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1498 0 122;
+		rotation 0 -270 0;
+		tileX 54;
+		tileY 30;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1502 0 122;
+		rotation 0 0 0;
+		tileX 55;
+		tileY 30;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Angle
+	{
+		position 1518 0 122;
+		rotation 0 -90 0;
+		tileX 59;
+		tileY 30;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1522 0 146;
+		rotation 0 -270 0;
+		tileX 60;
+		tileY 36;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01Short
+	{
+		position 1526 0 146;
+		rotation 0 0 0;
+		tileX 61;
+		tileY 36;
+		visGroupId 0;
+	};
+};

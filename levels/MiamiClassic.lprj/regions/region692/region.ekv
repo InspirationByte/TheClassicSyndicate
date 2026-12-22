@@ -1,0 +1,43 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 1274 0 1422;
+		rotation 0 -180 0;
+		tileX 62;
+		tileY 35;
+		visGroupId 0;
+	};
+	obj 00_Water_22x32
+	{
+		position 1182 0 1290;
+		rotation 0 -90 0;
+		tileX 39;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj 00_Water_22x32
+	{
+		position 1166 0 1418;
+		rotation 0 -90 0;
+		tileX 35;
+		tileY 34;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1078 0 1294;
+		rotation 0 -270 0;
+		tileX 13;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1062 0 1418;
+		rotation 0 0 0;
+		tileX 9;
+		tileY 34;
+		visGroupId 0;
+	};
+};

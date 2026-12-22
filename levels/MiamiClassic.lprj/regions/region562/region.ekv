@@ -1,0 +1,19 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 658 0 362;
+		rotation 0 -90 0;
+		tileX 36;
+		tileY 26;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 530 0 362;
+		rotation 0 -90 0;
+		tileX 4;
+		tileY 26;
+		visGroupId 0;
+	};
+};

@@ -1,0 +1,75 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 1442 0 -886;
+		rotation 0 -90 0;
+		tileX 40;
+		tileY 34;
+		visGroupId 0;
+	};
+	obj 00_Water_12x32
+	{
+		position 1306 0 -818;
+		rotation 0 0 0;
+		tileX 6;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_Water_12x32
+	{
+		position 1306 0 -946;
+		rotation 0 0 0;
+		tileX 6;
+		tileY 19;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -802;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 55;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -846;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 44;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -890;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 33;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -934;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 22;
+		visGroupId 0;
+	};
+	obj 00_Water_13x11
+	{
+		position 1354 0 -978;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 11;
+		visGroupId 0;
+	};
+	obj 00_Water_29x32
+	{
+		position 1438 0 -1014;
+		rotation 0 0 0;
+		tileX 39;
+		tileY 2;
+		visGroupId 0;
+	};
+};

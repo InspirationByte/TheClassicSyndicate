@@ -1,0 +1,126 @@
+straight default
+{
+	generate 0;
+	roadMaterial "concrete/concretefloor001";
+	roadTextureLength 8;
+	linkTransitionLength 4;
+	segmentLength 2;
+	pavementWidth 4;
+	curb
+	{
+		material "concrete/beton_pita";
+		width 0.3;
+		chamfer 0;
+		heightSteps 1;
+		textureSize 4;
+		segmentLength 2;
+	};
+	pavement
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps 0;
+			textureSize 4;
+			slope angle 90;
+		};
+	};
+	outer
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps -4;
+			textureSize 4;
+			slope angle 60;
+		};
+	};
+};
+junction default
+{
+	generate 0;
+	roadMaterial "concrete/concretefloor001";
+	roadTextureLength 8;
+	cornerRadius 6;
+	cornerPavement 1;
+	segmentLength 2;
+	pavementWidth 4;
+	curb
+	{
+		material "concrete/beton_pita";
+		width 0.3;
+		chamfer 0;
+		heightSteps 1;
+		textureSize 4;
+		segmentLength 2;
+	};
+	pavement
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps 0;
+			textureSize 4;
+			slope angle 90;
+		};
+	};
+	outer
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps -4;
+			textureSize 4;
+			slope angle 60;
+		};
+	};
+};
+area default
+{
+	generate 0;
+	roadMaterial "concrete/concretefloor001";
+	roadTextureLength 4;
+	cornerPavement 0;
+	segmentLength 2;
+	pavementWidth 4;
+	curb
+	{
+		material "concrete/beton_pita";
+		width 0.3;
+		chamfer 0;
+		heightSteps 1;
+		textureSize 4;
+		segmentLength 2;
+	};
+	pavement
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps 0;
+			textureSize 4;
+			slope angle 90;
+		};
+	};
+	outer
+	{
+		element
+		{
+			material "concrete/beton_pita";
+			width 1;
+			heightSteps -4;
+			textureSize 4;
+			slope angle 60;
+		};
+	};
+};
+generated
+{
+	hfieldCut 1;
+};
+new;

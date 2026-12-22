@@ -1,0 +1,281 @@
+objects
+{
+	obj CB6_PavementSet2
+	{
+		position -1518 0 18;
+		rotation 0 -270 0;
+		tileX 4;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj CB6_BuildingSetR
+	{
+		position -1518 0 10;
+		rotation 0 -270 0;
+		tileX 4;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj CB6_PavementSet2
+	{
+		position -1396.97 0 19;
+		rotation 0 -270 0;
+		tileX 34;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj CB6_BuildingSetR
+	{
+		position -1396.97 0 11;
+		rotation 0 -270 0;
+		tileX 34;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj 00_RoadsBig_EndInv
+	{
+		position -1454 0 22;
+		rotation 0 -270 0;
+		tileX 20;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj 00_RoadsBig_Small
+	{
+		position -1454 0 10;
+		rotation 0 -270 0;
+		tileX 20;
+		tileY 2;
+		visGroupId 0;
+	};
+	obj 00_RoadsBig_Big
+	{
+		position -1494 0 42;
+		rotation 0 -180 0;
+		tileX 10;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj 00_RoadsBig_Small
+	{
+		position -1514 0 42;
+		rotation 0 -180 0;
+		tileX 5;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj 00_RoadsBig_End
+	{
+		position -1470 0 42;
+		rotation 0 -180 0;
+		tileX 16;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj 00_JunctionMed
+	{
+		position -1450 0 38;
+		rotation 0 -180 0;
+		tileX 21;
+		tileY 9;
+		visGroupId 0;
+	};
+	obj 00_JunctionThin
+	{
+		position -1462 0 38;
+		rotation 0 -180 0;
+		tileX 18;
+		tileY 9;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Long
+	{
+		position -1470 0 54;
+		rotation 0 0 0;
+		tileX 16;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Med8
+	{
+		position -1442 0 46;
+		rotation 0 -90 0;
+		tileX 23;
+		tileY 11;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Angle02
+	{
+		position -1442 0 30;
+		rotation 0 0 0;
+		tileX 23;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Angle01
+	{
+		position -1430 0 22;
+		rotation 0 0 0;
+		tileX 26;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj 00_MuretHedge02_Angle01
+	{
+		position -1414 0 14;
+		rotation 0 0 0;
+		tileX 30;
+		tileY 3;
+		visGroupId 0;
+	};
+	obj 00_RoadHedge02_AngleStraight
+	{
+		position -1442.81 0 30.2606;
+		rotation 0 -270 0;
+		tileX 23;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_SemiLong
+	{
+		position -1437.44 0 18.2615;
+		rotation 0 -90 0;
+		tileX 24;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Outer
+	{
+		position -1350 0 18;
+		rotation 0 -180 0;
+		tileX 46;
+		tileY 4;
+		visGroupId 0;
+	};
+	obj 00_MuretBeton01_Small
+	{
+		position -1354 0 22;
+		rotation 0 0 0;
+		tileX 45;
+		tileY 5;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03AngleInv
+	{
+		position -1346 0 30;
+		rotation 0 -180 0;
+		tileX 47;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03_Long16
+	{
+		position -1382 0 34;
+		rotation 0 0 0;
+		tileX 38;
+		tileY 8;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03AngleInv
+	{
+		position -1422 0 30;
+		rotation 0 -90 0;
+		tileX 28;
+		tileY 7;
+		visGroupId 0;
+	};
+	obj lamp03
+	{
+		position -1486 0.0999908 26;
+		rotation 0 -270 0;
+		tileX 12;
+		tileY 6;
+		visGroupId 0;
+	};
+	obj lamp03
+	{
+		position -1514 0.0999908 26;
+		rotation 0 -270 0;
+		tileX 5;
+		tileY 6;
+		visGroupId 0;
+	};
+	obj lamp03
+	{
+		position -1470 0.0999908 10;
+		rotation 0 -270 0;
+		tileX 16;
+		tileY 2;
+		visGroupId 0;
+	};
+};
+occluders
+{
+	occluder
+	{
+		start -1480.95 -7.62939e-06 18.6468;
+		end -1558.22 0 -46.8312;
+		height 14.7342;
+	};
+};
+brushes
+{
+	brush
+	{
+		name "";
+		region 522;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 -0 -0 -1440;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 -0 -0 1438;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 1 -0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -1 -0 0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 1 -28;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N -0 -0 -1 4;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+};

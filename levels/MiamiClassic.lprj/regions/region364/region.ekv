@@ -1,0 +1,51 @@
+objects
+{
+	obj 00_HedgeWall03_Long16
+	{
+		position -861 0 -1047.37;
+		rotation 0 -270 0;
+		tileX 40;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall03_Long16
+	{
+		position -1001 0 -1051.37;
+		rotation 0 -90 0;
+		tileX 5;
+		tileY 57;
+		visGroupId 0;
+	};
+	obj 00_HedgeWall01
+	{
+		position -990 5.60376 -1034.84;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 57;
+		visGroupId 0;
+	};
+	obj 00_Water_10x32
+	{
+		position -818 0 -1030;
+		rotation 0 -90 0;
+		tileX 51;
+		tileY 62;
+		visGroupId 0;
+	};
+	obj D02_BuildingSetR
+	{
+		position -790 2.91161 -1046;
+		rotation 0 -90 0;
+		tileX 65535;
+		tileY 58;
+		visGroupId 0;
+	};
+	obj 00_Island01Sand
+	{
+		position -833.453 0 -1029.88;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 62;
+		visGroupId 0;
+	};
+};

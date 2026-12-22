@@ -1,0 +1,152 @@
+objects
+{
+	obj 00_Water_32x32
+	{
+		position 1858.07 0 718;
+		rotation 0 -180 0;
+		tileX 16;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1858.07 0 590;
+		rotation 0 -180 0;
+		tileX 16;
+		tileY 19;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1986.07 0 718;
+		rotation 0 -180 0;
+		tileX 48;
+		tileY 51;
+		visGroupId 0;
+	};
+	obj 00_Water_32x32
+	{
+		position 1986.07 0 590;
+		rotation 0 -180 0;
+		tileX 48;
+		tileY 19;
+		visGroupId 0;
+	};
+	obj 00_WaterSand_Long
+	{
+		position 1798 0 518;
+		rotation 0 -270 0;
+		tileX 1;
+		tileY 1;
+		visGroupId 0;
+	};
+	obj 00_WaterSand_Long
+	{
+		position 1798 0 550;
+		rotation 0 -270 0;
+		tileX 1;
+		tileY 9;
+		visGroupId 0;
+	};
+	obj 00_WaterSandEnd01b
+	{
+		position 1798 0 574;
+		rotation 0 -270 0;
+		tileX 1;
+		tileY 15;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1794.93 -1.08316 556.518;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 11;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1794.42 0 560.702;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 12;
+		visGroupId 0;
+	};
+	obj mcd_tree01pc
+	{
+		position 1793.7 0 588.951;
+		rotation 0 -270 0;
+		tileX 65535;
+		tileY 19;
+		visGroupId 0;
+	};
+	obj mcd_boat02
+	{
+		position 1842.28 0 616.771;
+		rotation 180 53.6084 180;
+		tileX 65535;
+		tileY 26;
+		visGroupId 0;
+	};
+};
+brushes
+{
+	brush
+	{
+		name "";
+		region 599;
+		groupId 65535;
+		visGroupId 1;
+		faces
+		{
+			face tools\physclip
+			{
+				N -1 0 0 1788;
+				U -4.37114e-08 0 1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 1 0 0 -1812;
+				U 1.19249e-08 0 -1 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 0 1 0 -12;
+				U -1 0 -8.74228e-08 0;
+				V -8.74228e-08 1.19249e-08 1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 0 -1 0 -0;
+				U -1 0 -8.74228e-08 0;
+				V 8.74228e-08 -4.37114e-08 -1 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 0 0 1 -908;
+				U 1 0 0 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+			face tools\physclip
+			{
+				N 0 0 -1 620;
+				U -1 0 -8.74228e-08 0;
+				V 0 1 0 0;
+				TS 4 4;
+				TR 0;
+			};
+		};
+	};
+};

@@ -1,0 +1,64 @@
+version 3;
+cellsSize 64;
+regionsWidth 64;
+regionsHeight 64;
+leftHandedRoads 0;
+CameraPosition 119.385 1.67445 97.4921;
+CameraRotation 2.79993 -23.6952 0;
+objectDefs
+{
+	static iview_solid
+	{
+		flags 0;
+	};
+	static iview_nocollision
+	{
+		flags 2;
+	};
+	static iview_ground
+	{
+		flags 1;
+	};
+	domain_volume city_buildings_volume;
+	domain_volume parking_volume;
+	domain_volume tunnel_volume;
+	gameobj break_lamp_sparks;
+	gameobj smash_woodflecks;
+	gameobj smash_mailbox;
+	gameobj smash_trash;
+	gameobj smash_wood;
+	gameobj hydrantFlow;
+	gameobj sparks;
+	gameobj smoke_black;
+	gameobj water_test;
+	gameobj sound_path;
+	gameobj spawn_point;
+	gameobj light_set_1;
+	gameobj light_entity_door;
+	domain_volume nav_open_area;
+	domain_volume nav_closed_area;
+	domain_volume nav_dynamic_carver;
+	domain_volume phys_trigger_volume;
+};
+visGroups
+{
+	visgroup 0
+	{
+		name default;
+		enabled 1;
+		visible 1;
+		navMesh 1;
+	};
+	visgroup 1
+	{
+		name SoundVolumes;
+		enabled 1;
+		visible 0;
+		navMesh 1;
+	};
+};
+roadsGeneratedFlags 1;
+regions
+{
+	region 2080;
+};

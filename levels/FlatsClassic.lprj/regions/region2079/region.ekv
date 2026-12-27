@@ -1,0 +1,51 @@
+objects
+{
+	obj Flat01_Pavement
+	{
+		position -30 0 54;
+		rotation 0 -90 0;
+		tileX 24;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj Flat_Miami_035
+	{
+		position -61.3701 0 52.5689;
+		rotation 0 -90 0;
+		tileX 16;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj pkd_iviewlight_warm
+	{
+		position -59.3139 11.7612 52.0774;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 13;
+		visGroupId 0;
+	};
+	obj spawn_point freeride_spawn
+	{
+		position -59.5876 0.369186 44.0883;
+		rotation 0 -180 0;
+		tileX 65535;
+		tileY 10;
+		visGroupId 0;
+	};
+	obj flat_miami_light
+	{
+		position -60.8155 3.78827 36.6142;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 9;
+		visGroupId 0;
+	};
+	obj FLAT_MIAMI
+	{
+		position -60.5219 -0.157318 35.6009;
+		rotation 0 0 0;
+		tileX 65535;
+		tileY 9;
+		visGroupId 0;
+	};
+};

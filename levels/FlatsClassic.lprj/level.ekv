@@ -1,0 +1,144 @@
+version 3;
+cellsSize 32;
+regionsWidth 64;
+regionsHeight 64;
+leftHandedRoads 0;
+CameraPosition -58.8568 1.51797 33.9863;
+CameraRotation 11.5001 24.8995 0;
+objectDefs
+{
+	gameobj newsSheets;
+	gameobj mailSheets;
+	gameobj leaves;
+	gameobj cone;
+	gameobj pillar;
+	gameobj cardbox1;
+	gameobj cardbox2;
+	gameobj cardbox3;
+	gameobj trashbin1;
+	gameobj trashbin2;
+	gameobj mailbox1;
+	gameobj fence1;
+	gameobj rblock1;
+	gameobj sadvert;
+	gameobj bench1;
+	gameobj schair1;
+	gameobj umbrella1;
+	gameobj utable;
+	gameobj sfence1;
+	gameobj sign_yield;
+	gameobj sign_childxing;
+	gameobj sign_limit20;
+	gameobj sign_limit55;
+	gameobj sign_noenter;
+	gameobj sign_nopark;
+	gameobj sign_noturn_l;
+	gameobj sign_noturn_r;
+	gameobj sign_only_l;
+	gameobj sign_stop;
+	gameobj sign_pedxing;
+	gameobj ball;
+	gameobj shydrant1;
+	gameobj dumpster;
+	gameobj spawn_point;
+	gameobj sound_path;
+	static FLAT_MIAMI
+	{
+		flags 0;
+	};
+	gameobj lightpost1;
+	gameobj lightpost2;
+	gameobj lightpost1_warm;
+	gameobj lightpost2_warm;
+	gameobj garage_light;
+	gameobj trafficlight1;
+	gameobj trafficlight2;
+	gameobj tree1;
+	gameobj tree2;
+	gameobj tree3;
+	gameobj tree4;
+	gameobj water_test;
+	gameobj smoke_black;
+	gameobj sparks;
+	gameobj hydrantFlow;
+	gameobj smash_wood;
+	gameobj smash_trash;
+	gameobj smash_mailbox;
+	gameobj smash_woodflecks;
+	static Flat01_Pavement
+	{
+		flags 1;
+	};
+	static Flat_Miami_035
+	{
+		flags 0;
+	};
+	gameobj mcd_tlight01;
+	gameobj lamp01;
+	gameobj lamp02;
+	gameobj lamp03;
+	gameobj lamp01_warm;
+	gameobj lamp02_warm;
+	gameobj mcd_neonred;
+	gameobj mcd_neongreen;
+	gameobj mcd_neonblu;
+	gameobj mcd_neonorange;
+	gameobj mcd_neonpink;
+	gameobj mcd_neonyellow;
+	gameobj mcd_neoncyan;
+	gameobj mcd_neonred_light;
+	gameobj mcd_neongreen_light;
+	gameobj mcd_neonblu_light;
+	gameobj mcd_neonblu_light_wide;
+	gameobj mcd_neonorange_light;
+	gameobj mcd_neonpink_light;
+	gameobj mcd_neoncyan_light;
+	gameobj mcd_neonyellow_light;
+	gameobj pkd_iviewlight_warm;
+	gameobj mcd_palm02psx;
+	gameobj mcd_palm01psx;
+	gameobj mcd_tree01pc;
+	gameobj rglass0123;
+	gameobj mcd_fence01;
+	gameobj mcd_barrier01;
+	gameobj mcd_cone01;
+	gameobj mcd_chair01;
+	gameobj mcd_table01;
+	gameobj mcd_umbrella01;
+	gameobj mcd_box01;
+	gameobj mcd_barrel01;
+	gameobj mcd_parkingmeter01;
+	gameobj mcd_sign_noentry;
+	gameobj mcd_sign_noleftturn;
+	gameobj mcd_sign_norightturn;
+	gameobj mcd_sign_speedlimit30;
+	gameobj mcd_sign_straightahead;
+	gameobj mcd_sign_turnleft;
+	gameobj mcd_sign_turnright;
+	gameobj flat_miami_light;
+	gameobj slamp1;
+	gameobj break_lamp_sparks;
+	domain_volume tunnel_volume;
+	domain_volume parking_volume;
+	domain_volume city_buildings_volume;
+	gameobj elpole;
+	domain_volume nav_open_area;
+	domain_volume nav_closed_area;
+	domain_volume nav_dynamic_carver;
+	domain_volume phys_trigger_volume;
+};
+visGroups
+{
+	visgroup 0
+	{
+		name default;
+		enabled 1;
+		visible 1;
+		navMesh 1;
+	};
+};
+roadsGeneratedFlags 1;
+regions
+{
+	region 2079;
+};

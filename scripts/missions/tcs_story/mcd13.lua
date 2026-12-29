@@ -70,7 +70,7 @@ MISSION.Init = function()									-- Preparing Introduction
 
 	--sounds:Precache( "door.garage" )
 
-	local metro = WorldEvents:MakeInformantMover()
+	local metro = LevelEvents:MakeInformantMover()
 	MISSION.metro = metro 
 	
 	-- For the load time, set player car

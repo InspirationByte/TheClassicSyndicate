@@ -410,7 +410,7 @@ function EventTable:Update(delta)
 	self.cleanUpDoor:Update(delta)
 end
 
--- this function can be called from mission as WorldEvents:MakeInformantMover()
+-- this function can be called from mission as LevelEvents:MakeInformantMover()
 function EventTable:MakeInformantMover()
 	-- remove other movers
 	for k,mover in ipairs(self.moverList) do

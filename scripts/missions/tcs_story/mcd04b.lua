@@ -172,7 +172,7 @@ function MISSION.FelonySetDelay()
 end
 
 function MISSION.cleanUpDoor()
-	WorldEvents.cleanUpDoor:Open()
+	LevelEvents.cleanUpDoor:Open()
 end
 
 function MISSION.OnDone()						-- Marker disappears after reached by player

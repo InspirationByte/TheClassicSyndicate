@@ -197,13 +197,13 @@ MISSION.Phase1Update = function( delta )
 			if playerCar:GetPursuedCount() > 0 then
 				gameHUD:ShowScreenMessage("#LOSE_TAIL_MESSAGE", 1.5)	--.. Lost tail message on screen
 				--sound:Play()
-				WorldEvents.jeanPaulDoor:Close()
+				LevelEvents.jeanPaulDoor:Close()
 			
 			elseif distToTarget < 15 then	-- If player enters % meters radius while pursued, then..
 
 				if playerCar:GetPursuedCount() == 0 then
 					--sound:Play()
-					WorldEvents.jeanPaulDoor:Open()
+					LevelEvents.jeanPaulDoor:Open()
 				end
 
 				if distToTarget < 3 then
@@ -225,7 +225,7 @@ end
 ----------------------------------------------------------------------------------------------
 
 function MISSION.DoorFinal()						-- Marker disappears after reached by player
-	WorldEvents.jeanPaulDoor:Close()
+	LevelEvents.jeanPaulDoor:Close()
 end
 
 function MISSION.OnDone()						-- Marker disappears after reached by player

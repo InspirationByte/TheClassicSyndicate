@@ -6,7 +6,7 @@ local ModInit = {
 	Title = "The Classic Syndicate",
 
 	CreatedBy = "_matti, Soapy, Nik",
-	Version = "1.8.2",
+	Version = "1.9",
 	
 	PreBoot = false,
 
